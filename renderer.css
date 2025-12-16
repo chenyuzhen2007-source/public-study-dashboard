@@ -1,0 +1,70 @@
+body {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: url(wood.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 140%;
+}
+
+#whole-list {  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#add-mission {
+    display: flex;
+    flex-direction: row;
+}
+#add-input {
+    margin-right: 20px;
+}
+
+ul {
+    margin-bottom: 40px;
+    margin-top: 10px;
+    list-style-type: none;
+}
+li {
+    font-size: 150%;
+}
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+    color: green;
+}
+button.delete-button {
+    font-weight: 200;
+    margin-left: 50px;
+    opacity: 1;
+}
+input.checked {
+    accent-color: green;
+}
+#progress-display {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 200px;
+    font-size: 125%;
+}
+#progress {
+    font-size: 150%;
+}
+#percentage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 150%;
+}
+#percentage.well-done {
+    color:green;
+}
+h1 {
+    font-size: 200%;
+}
